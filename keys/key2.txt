@@ -1,0 +1,11 @@
+Reflect Beat plus — key 2
+
+password : Konami ReflecBeatplus.
+md5 key  : 404bd8026bec6466e532dbf02d0de5e4
+iv       : e36631da2c85a064
+
+obfuscated key bytes (22):
+  4b 6e 6c 5e 69 64 1a 4b 5d 5d 62 5a 57 35 57 52 64 5f 5a 62 5f 19
+
+deobfuscation: key[i] = (obfuscated[i] + i) & 0xff
+  -> "Konami ReflecBeatplus."

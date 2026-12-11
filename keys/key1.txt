@@ -1,0 +1,11 @@
+Reflect Beat plus — key 1
+
+password : Konami ReflecBeat For iOS.
+md5 key  : 8f26f67751ad5494153a6c98fa85fe1f
+iv       : e36631da2c85a064
+
+obfuscated key bytes (26):
+  4b 6e 6c 5e 69 64 1a 4b 5d 5d 62 5a 57 35 57 52 64 0f 34 5c 5e 0b 53 38 3b 15
+
+deobfuscation: key[i] = (obfuscated[i] + i) & 0xff
+  -> "Konami ReflecBeat For iOS."
